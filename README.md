@@ -6,12 +6,12 @@
 
 Make.fun bounty `u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670` ($2, top 10 paid). [Bounty page](https://make.fun/bounty/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670)
 
-`main.py` writes one short DIY recipe to `/output/entry.txt`: a 30 ml EDP
-(15%) rebuilding the Baccarat Rouge 540 scent from its public notes —
-saffron and jasmine on top; amberwood and ambergris in the heart; fir
-balsam, cedar, sugar cane, ambroxan and oakmoss in the base — with every
-material in drops and ml (90 drops = 4.5 ml concentrate), mixing order,
-a 4-week maceration, dilution math (4.5 + 25.5 = 30 ml), sourcing, and
-wear, storage and safety notes.
+`main.py` writes one short DIY recipe to `/output/entry.txt` (v2): a 30 ml
+EDP (~17%) rebuilding the Baccarat Rouge 540 scent from its public notes —
+saffron and jasmine on top; amberwood and ambergris (ambroxan) in the
+heart; cedar, fir balsam, sugar cane and oakmoss in the base. All materials
+are 10% dilutions (100 drops = 5 ml concentrate, 20 drops ≈ 1 ml), diluted
+5 + 25 = 30 ml, macerated 4 weeks, with sourcing, a settled-blotter test,
+and wear, storage and safety notes.
 
-Run: `python3 main.py` (writes `/output/entry.txt`, 989 characters).
+Run: `python3 main.py` (writes `/output/entry.txt`, 995 characters).
